@@ -1,0 +1,7 @@
+services:
+  app:
+    image: superjordi/devopswithdocker-homework:latest
+    container_name: devopswithdocker-homework
+    ports:
+      - "8080:8080"
+    restart: unless-stopped
